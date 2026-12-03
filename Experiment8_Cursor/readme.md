@@ -100,7 +100,8 @@ END;
 **Output:**  
 The program should display the employee details or an error message.
 
-![image](https://github.com/user-attachments/assets/420e25ee-9a22-4def-945e-0494dee9aed2)
+<img width="733" height="291" alt="image" src="https://github.com/user-attachments/assets/ae8163bd-b5fc-4b7f-ad6a-7f561f5fe506" />
+
 
 
 ---
@@ -146,7 +147,7 @@ END;
 **Output:**  
 The program should display the employee details within the specified salary range or an error message if no data is found.
 
-![image](https://github.com/user-attachments/assets/61f49c12-dcc3-4712-a366-e917595623f0)
+<img width="545" height="248" alt="image" src="https://github.com/user-attachments/assets/6c69607a-5ead-464e-a50a-5137baefcf7d" />
 
 
 ---
@@ -188,7 +189,8 @@ END;
 **Output:**  
 The program should display employee names with their department numbers or the appropriate error message if no data is found.
 
-![image](https://github.com/user-attachments/assets/a208f8c1-0913-482c-a283-b586626e5140)
+<img width="736" height="307" alt="image" src="https://github.com/user-attachments/assets/461ec37a-a4d3-4ea1-b0cd-85744c62fb0a" />
+
 
 
 ---
@@ -237,7 +239,8 @@ END;
 **Output:**  
 The program should display employee records or the appropriate error message if no data is found.
 
-![image](https://github.com/user-attachments/assets/65664ead-e13d-4ad4-a9df-4e2bae9c8012)
+<img width="882" height="318" alt="image" src="https://github.com/user-attachments/assets/9e82f455-f41b-41c2-b197-2475968cede8" />
+
 
 
 ---
@@ -283,7 +286,8 @@ END;
 **Output:**  
 The program should update employee salaries and display a message, or it should display an error message if no data is found.
 
-![image](https://github.com/user-attachments/assets/a3e41b43-317a-4ff1-ae8b-85f80a7ff8ad)
+<img width="862" height="286" alt="image" src="https://github.com/user-attachments/assets/7ca6ea19-2d4e-46b8-8bd8-ed15eccde41e" />
+
 
 
 ---
